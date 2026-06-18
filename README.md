@@ -86,7 +86,7 @@ VITE ready in ~400ms
 
 ### 4. Open the app
 
-Visit **[http://localhost:5173](http://localhost:5173)** in your browser.
+Visit **[https://personal-task-manager-gold.vercel.app/](https://personal-task-manager-gold.vercel.app)** in your browser.
 
 ---
 
